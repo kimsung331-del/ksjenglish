@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Naver Search Advisor crawler (Yeti)
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://ksjenglish.com/sitemap.xml

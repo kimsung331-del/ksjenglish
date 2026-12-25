@@ -1,0 +1,126 @@
+.entry{display:grid;place-items:center;margin:0;background:radial-gradient(circle at 20% 5%,#dbeafe,transparent 50%),#eff4fa;min-height:100svh;color:#11274b;font:16px/1.6 system-ui,sans-serif}
+.entry main{width:min(88%,450px);box-sizing:border-box;padding:36px clamp(18px,5vw,40px);background:white;border-radius:26px;box-shadow:0 24px 60px #15336519}
+.entry h1{margin:6px 0;font-size:28px;letter-spacing:-1px}.entry p,.entry a{font-size:14px;color:#536784}.entry input,.entry button{display:block;font:inherit;box-sizing:border-box;width:100%;border:1px solid #cad5e3;border-radius:13px;padding:14px;margin:8px 0 16px}.entry button{background:#2354d9;color:white;font-weight:bold;cursor:pointer}.entry label{font-weight:bold}.entry [role=alert]{color:#bb362a}.entry small{font-size:11px;letter-spacing:1px;color:#2756bb;font-weight:bold}.orb{margin:36px 0 18px;background:#15336d;color:#ffdd7a;width:58px;text-align:center;font-size:36px;border-radius:18px}
+#sync{font-size:12px;color:#445b74;text-align:center;background:#eef5ff;padding:4px}#sync:empty{display:none}.overview{background:#142f60;color:white;border-radius:20px;padding:22px;margin:15px 0}.overview h2{margin:4px 0;color:white}.overview small{color:#daebff}.overview button{margin:6px 0}.pupilBox{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px}.pupilBox article{padding:18px;border-radius:16px}.pupilBox p{margin:6px 0}.pupilBox button{padding:8px 11px}.pupilBox summary{cursor:pointer;margin-top:12px}.late{color:#bd4039}.taskrow{padding:14px 0;border-top:1px solid #dbe4f1}.taskrow strong{flex:1;min-width:145px}.portalQR{text-align:center}.portalQR img{display:block;width:min(100%,320px);margin:auto}.portalQR a{display:block;overflow-wrap:anywhere}#app .report{overflow-wrap:anywhere}#app .report p{border-bottom:1px solid #dee6f1;padding:9px 0}.portalForm select,.portalForm input{max-width:100%}.portalForm label{display:block;margin-top:12px}.portalForm input[type=checkbox]{width:auto}.portalForm fieldset{max-height:220px;overflow:auto;border:1px solid #d3e0ee;border-radius:12px}
+@media print{#sync,.noPrint{display:none!important}.portalQR,.report{color:#111}.report p{break-inside:avoid}}
+.overview .row button,.overview .row button:visited{background:#fff;border:1px solid #c2d5f1;color:#12325e;min-height:46px}
+.overview .row button:hover,.overview .row button:focus-visible{color:#133d90;background:#e6efff;border-color:#94bbff}
+.overview .row button:first-child{background:#ffdc80;color:#172f51;border-color:#ffdc80}
+.overview .row{gap:8px}.overview .row button{margin:2px 0}
+.accountActions{margin-top:12px;display:flex;gap:6px;flex-wrap:wrap;border-top:1px solid #dce4ef;padding-top:12px}
+.accountActions button{color:#17335d}.accountActions button:last-child{color:#a43037}
+#box input{width:100%;margin:4px 0 8px}#box label{display:block;margin-top:6px}
+#box .notice{white-space:pre-wrap;overflow-wrap:anywhere;color:#182e50;background:#eff5ff;padding:15px;border-radius:12px;user-select:text}
+.entry button:disabled{opacity:.65}.entry label{font-size:15px}.entry input{font-size:16px}.entry .orb{margin:18px 0 10px}
+@media(max-width:540px){.overview .row button{flex:1 1 42%;padding:10px 6px}.overview{padding:17px}.entry main{padding:24px 20px}}
+.planCard{margin:14px 0;padding:14px;background:#edf4ff;color:#153563;border-radius:14px}.planCard button{margin:3px}#chosen fieldset{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px;align-items:center}#chosen fieldset label{margin:0}.portalForm .row label{flex:1;min-width:140px}
+
+#chosen>div{padding:14px;border:1px solid #ccd9ef;border-radius:14px;margin:12px 0}
+#chosen fieldset{min-width:0;padding:10px}
+#chosen small{display:block;color:#224f99;margin-top:8px}
+#chosen label{padding:6px;background:#eff4fc;border-radius:8px;cursor:pointer}
+#chosen label:has(:checked){background:#164eb5;color:white}
+#findBook,#which{width:100%;margin-top:8px}
+#allWords[hidden]{display:none}
+.entry header{position:relative;background:linear-gradient(115deg,#fff 44%,#e2edff);border-radius:16px;overflow:hidden;padding:10px 0 8px}
+.entry header img:first-child{display:block;max-width:58%;margin-bottom:12px}
+.entry header small{font-size:clamp(8px,2.1vw,10px);letter-spacing:.5px}
+.entry header h1{font-size:clamp(19px,5.8vw,27px);margin:0}
+.entry .teacher{position:absolute;bottom:0;right:2%;height:96%;max-width:34%;object-fit:contain;object-position:bottom}
+.entry main{padding-block:22px}
+@media(max-height:760px){.entry main{padding-block:12px}.entry p{margin:8px 0}.entry input,.entry button{padding:10px;margin:4px 0 10px}}
+.rosterTop,.rosterTools,.rosterMeta,.pupilActions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rosterTop{justify-content:space-between}.rosterTop h2{font-size:24px}
+.rosterTools{margin:16px 0}.rosterTools input{flex:1;min-width:min(190px,100%)}.rosterTools select{max-width:50%}
+.rosterStats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.rosterStats button{font-size:14px;color:#506380;text-align:left;padding:12px 18px;border-radius:14px}
+.rosterStats b{display:block;font-size:25px;color:#192f51}
+.rosterStats [data-state=retry] b{color:#b63236}.rosterStats [data-state=wait] b{color:#945700}.rosterStats [data-state=pass] b{color:#04785f}
+.rosterStats button[aria-pressed=true]{background:#edf4ff;border-color:#2a60dd;box-shadow:inset 0 0 0 1px #2a60dd}
+.rosterMeta{margin:18px 0 9px}.rosterMeta b{margin-right:auto}.rosterMeta button,.pupilActions button{padding:8px 11px;font-size:14px}
+#rosterList{background:white;border:1px solid #e0e6ef;border-radius:16px}
+.pupilLine+.pupilLine{border-top:1px solid #e3eaf2}
+.pupilGrid{display:grid;align-items:center;padding:15px;gap:14px;grid-template-columns:1.2fr 78px 2fr 80px 110px auto}
+.pupilGrid small{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.pupilGrid>div{min-width:0;overflow-wrap:anywhere}.pupilName b{font-size:17px}
+.state{font-size:13px;font-weight:bold;text-align:center;padding:5px 8px;border-radius:20px;color:#546378;background:#eef1f6}
+.state.retry{color:#a52030;background:#ffeaeb}.state.wait{color:#885000;background:#fff3d7}.state.pass{color:#006c53;background:#ddf8ed}
+.pupilInfo{padding:16px;background:#f7faff;overflow-wrap:anywhere;border-radius:14px}.pupilInfo p{font-size:14px}
+.rosterHint{font-size:13px;margin:12px 0 24px}
+@media(max-width:920px){
+.pupilGrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:8px 12px}
+.pupilName{grid-column:1/3}.pupilName small{display:inline;margin-left:9px;white-space:normal}
+.pupilPlan{grid-column:1/-1}.pupilPlan small{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.pupilActions{grid-column:1/-1}.pupilActions button{flex:1;min-height:40px}
+.pupilGrid>div:nth-child(5){grid-column:2/4}
+.rosterStats{gap:4px}.rosterStats button{text-align:center;padding:8px 0;font-size:12px}.rosterStats b{font-size:20px}
+.rosterTools select{flex:1}.rosterTools input{min-width:100%;order:3}.rosterMeta button{font-size:12px;padding:8px}
+}
+#chosen summary{cursor:pointer;color:#194794;padding:8px 0;font-weight:bold}#chosen details button{margin:2px;padding:8px}#chosen small{overflow-wrap:anywhere}
+
+.entry .dest{display:grid;gap:9px}
+.entry .dest button{margin:0;padding:12px;border:1px solid #2354d9}
+.entry .dest button+button{background:#eef4ff;color:#1645b8;border-color:#bbcff8}
+.entry header h1{max-width:65%;word-break:keep-all;line-height:1.25}
+
+.portalForm [hidden]{display:none!important}
+.bulkList{max-height:220px;overflow:auto;border:1px solid #dbe3ef;border-radius:12px;padding:8px;margin:10px 0}
+.portalForm .bulkList label,.portalForm #weekDays label{display:flex;align-items:center;gap:8px;padding:8px;margin:0;cursor:pointer}
+.portalForm .bulkList input,.portalForm #weekDays input{width:20px;height:20px;flex:none;accent-color:#2056ce}
+.portalForm .bulkList label:has(:checked),#weekDays label:has(:checked){background:#eaf2ff;border-radius:8px;color:#1346a6}
+.rosterStats{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media(max-width:760px){.rosterStats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.verbBadge{display:block;width:fit-content;max-width:100%;margin:6px 0;padding:4px 8px;border:1px solid #acceef;border-radius:8px;background:#eef6ff;color:#184d89;font-size:13px;font-weight:700;line-height:1.45;white-space:normal;word-break:keep-all}
+.flash .verbBadge,.verdict .verbBadge{margin:10px auto;font-size:15px}
+@media print{.verbBadge{font-size:8pt;margin:2px 0;padding:0;border:none;color:#222}}
+.riverArt{margin:8px auto;max-width:510px;border-radius:18px;overflow:hidden;background:#103454;color:#fff}
+.riverArt svg{width:100%;display:block;max-height:215px}
+.riverArt>div{display:flex;justify-content:space-between;align-items:center;gap:5px;padding:9px 12px;font-size:13px;flex-wrap:wrap}
+.riverArt span{color:#ffe29c}.riverArt progress{width:100%;height:7px;display:block;accent-color:#56ecd7}
+.riverTile{border:1px solid #95d8d0;background:#ecfcf7}
+.riverWord{text-align:center;font-size:clamp(20px,5vw,32px);overflow-wrap:anywhere;margin:12px auto}
+@media(prefers-reduced-motion:no-preference){.riverArt.fed svg{animation:riverFeed .55s ease-out}@keyframes riverFeed{45%{filter:brightness(1.5);transform:scale(1.04)}}}
+.extraRow,.undoExtra{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;margin:6px 0;border-radius:12px;background:#f4f7fc}
+.extraRow b,.extraRow small{display:block;overflow-wrap:anywhere;line-height:1.5}
+.extraRow b{font-size:14px}.extraRow small{color:#506282}
+button.removeExtra{background:#fff;color:#af2638;border:1px solid #edb8c1;padding:9px 13px;min-height:44px;flex:none;font-size:14px}
+button.removeExtra:hover{background:#fff0f1;color:#941227}
+.undoExtra{position:sticky;top:6px;z-index:20;background:#173458;color:white;box-shadow:0 4px 12px #14294722}
+.undoExtra button{background:white;color:#173458;flex:none}
+.alertBanner{padding:16px 18px;border:1px solid #ffd490;background:#fff8ea;border-radius:16px;margin:14px 0;overflow-wrap:anywhere;color:#733a05}
+.alertBanner p,.reminderDesk p{font-size:14px;line-height:1.55;overflow-wrap:anywhere}
+.reminderDesk .alertName{display:flex;gap:10px;align-items:center;font-size:16px;font-weight:700}
+.reminderDesk .alertName input{width:22px;height:22px;accent-color:#2459df}
+.reminderDesk .planCard:has(:checked){background:#edf5ff;outline:1px solid #85acf5}
+.reminderDesk summary{cursor:pointer;padding:10px;font-weight:650}
+button.yellow{background:#ffe34f;color:#312408}
+#remBody{font:inherit;line-height:1.6;color:#182d45;padding:10px;border:1px solid #c5d4ed;border-radius:10px;box-sizing:border-box}
+.pupilActions .withdrawPupil{color:#a52234;background:#fff6f6;border:1px solid #edbfc4;white-space:nowrap;flex:0 0 auto}
+
+/* Scheduled lessons and make-up work */
+.makeupBlock,.assignedLessons,.makeupDone{margin:18px 0;padding:clamp(16px,3vw,24px);border:1px solid #dce4ef;border-radius:18px;background:#fff}
+.makeupBlock{border-color:#efcf99}
+.makeupBlock h2,.assignedLessons h2{margin:0;color:#152e52;font-size:21px}
+.makeupBlock h2 span{margin-left:5px;padding:3px 9px;border-radius:20px;color:#85460d;background:#fff1d5;font-size:16px}
+.makeupBlock>p,.lessonItem p,.makeupNext p{font-size:15px;line-height:1.55;margin:7px 0 12px;color:#475b78;word-break:keep-all}
+.lessonItem{padding:18px 0 0;overflow-wrap:anywhere}
+.lessonItem+.lessonItem,.makeupBlock .lessonItem{margin-top:18px;border-top:1px solid #e3eaf2}
+.lessonItem h3{font-size:18px;line-height:1.5;color:#112f57;margin:5px 0;word-break:keep-all;overflow-wrap:anywhere}
+.lessonMeta,.lessonActions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lessonMeta{justify-content:space-between;font-size:14px;color:#475d7b}
+.isMissed .lessonMeta,.state .late{color:#97410b;font-weight:700}
+.state .late{display:block;font-size:12px;white-space:normal;line-height:1.45}
+.lessonScore{font-size:15px;color:#3b5273}
+.lessonActions{margin-top:12px}
+.lessonActions button,.makeupNext button{min-height:48px;touch-action:manipulation;font-size:16px}
+.makeupDone{background:#f2fbf7;border-color:#c1e6d8;color:#09644b}
+.makeupDone summary{cursor:pointer;font-weight:700;font-size:16px}
+.makeupDone p{color:#264b41;margin:12px 0 0;overflow-wrap:anywhere}
+.makeupNext{border:1px solid #acdcca;background:#f3fcf9}
+.makeupNext b{font-size:19px;color:#076349}
+.makeupNext button{margin:4px 6px 4px 0}
+@media(max-width:540px){
+ .lessonActions button{flex:1 1 auto;padding:10px 12px}
+ .lessonActions .primary{flex-grow:2}
+ .makeupNext button{width:100%}
+}
