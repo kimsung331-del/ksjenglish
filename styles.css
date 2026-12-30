@@ -363,3 +363,12 @@ nav.footer-links { margin-top:20px; padding-top:18px; border-top:1px solid #ffff
 }
 .admission-track > span { font-weight: 500; white-space: nowrap; }
 .admission-track > strong { font-weight: 800; word-break: keep-all; }
+
+/* 2027 winter special lecture promo (home) */
+.winter-promo{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px 24px;margin-top:28px;padding:22px 26px;border:1px solid #cfe3c0;border-radius:16px;background:linear-gradient(120deg,#f3fbe8,#eef7f3)}
+.winter-promo .eyebrow{margin:0 0 4px;color:#114d40}
+.winter-promo h2{margin:0;font-size:clamp(1.25rem,2.6vw,1.8rem);letter-spacing:-.05em}
+.winter-promo p.muted{margin:6px 0 0;font-size:.95rem;max-width:52ch}
+.winter-promo .button{flex:none}
+.winter-promo-text{min-width:0}
+@media(max-width:700px){.winter-promo{padding:18px 16px}.winter-promo .button{width:100%;justify-content:center}}
